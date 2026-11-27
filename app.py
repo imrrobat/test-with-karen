@@ -18,4 +18,9 @@ def about_view():
     return render_template("about.html", name=programmer_name)
 
 
+@app.route("/test")
+def test_view():
+    return "hii!"
+
+
 app.run(debug=True)
